@@ -2,7 +2,8 @@ import type { ReactNode } from "react";
 import { useLocation } from "react-router-dom";
 import Header from "./Header";
 import Footer from "./Footer";
-import { overlayHeaderRoutes } from "../data/siteConfig";
+import Snowfall from "./Snowfall";
+import { overlayHeaderRoutes, siteConfig } from "../data/siteConfig";
 
 export default function Layout({ children }: { children: ReactNode }) {
   const { pathname } = useLocation();
@@ -16,6 +17,7 @@ export default function Layout({ children }: { children: ReactNode }) {
       >
         Skip to main content
       </a>
+      {siteConfig.seasonal.snowfall && <Snowfall />}
       <Header />
       {/* The header is fixed/overlaid, so most pages need top clearance.
           Pages listed in overlayHeaderRoutes start with a full-bleed section

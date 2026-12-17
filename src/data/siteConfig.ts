@@ -18,6 +18,10 @@ export const siteConfig = {
     "Kenyan maize flour",
   ],
   currentYear: new Date().getFullYear(),
+  // Seasonal effects. Set snowfall to false to switch the falling snow off.
+  seasonal: {
+    snowfall: true,
+  },
 };
 
 // Full site link list — used by the footer sitemap, which lists every page

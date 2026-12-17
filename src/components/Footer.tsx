@@ -91,6 +91,16 @@ export default function Footer() {
         <div className="container-page py-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-harvest-100/70">
           <p>© {siteConfig.currentYear} Mavuno. All Rights Reserved.</p>
           <div className="flex items-center gap-5">
+            <a
+              href="https://zoogroupholdings.co.ke"
+              target="_blank"
+              rel="noreferrer"
+              className="hover:text-maize-400"
+            >
+              Designed by Zoo Group Holdings
+            </a>
+          </div>
+          <div className="flex items-center gap-5">
             <Link to="/privacy-policy" className="hover:text-maize-400">Privacy Policy</Link>
             <Link to="/terms" className="hover:text-maize-400">Terms & Conditions</Link>
           </div>
