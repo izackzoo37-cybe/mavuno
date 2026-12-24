@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import { NavLink, useLocation } from "react-router-dom";
 import { primaryNavLinks, overlayHeaderRoutes } from "../data/siteConfig";
-import logo from "../assets/mavuno-logo.png";
+import logo from "../assets/mavuno-logo-web.webp";
 
 const SCROLL_THRESHOLD = 24;
 

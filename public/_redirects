@@ -1,2 +1,6 @@
-# Single-page app routing for Netlify / Cloudflare Pages.
-/*    /index.html   200
+# Send the www address to the main domain so Google sees one site.
+https://www.mavunomaizeflour.co.ke/*  https://mavunomaizeflour.co.ke/:splat  301!
+
+# Every real page is pre-rendered to its own file, which Netlify serves first.
+# Any other address gets the site's 404 page with a true 404 status.
+/*  /404.html  404

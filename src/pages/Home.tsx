@@ -12,6 +12,8 @@ import ProductRangeCard from "../components/ProductRangeCard";
 import NewsCard from "../components/NewsCard";
 import ManufacturingIcon from "../components/ManufacturingIcons";
 import { siteConfig } from "../data/siteConfig";
+import { organizationSchema, websiteSchema } from "../data/structuredData";
+import shareImage from "../assets/hero-welcome.jpg";
 import { productSizes, productFeatures } from "../data/productInfo";
 import { companyInfo } from "../data/companyInfo";
 import { newsArticles } from "../data/news";
@@ -21,8 +23,6 @@ import qualityHero from "../assets/quality-nutrition-hero.jpg";
 import aboutTeamImage from "../assets/about-team-3.jpg";
 import manufacturingImage from "../assets/manufacturing-hero.jpg";
 import whereToBuyImage from "../assets/hero-availability.jpg";
-
-const productImg = productSizes.find((p) => p.size === "2kg")!.image;
 
 const manufacturingPreviewSteps: { step: string; label: string; icon: StageIcon }[] = [
   { step: "01", label: "Maize", icon: "sourcing" },
@@ -50,17 +50,12 @@ export default function Home() {
   return (
     <>
       <SEO
-        title="Premium Fortified Maize Flour, A Product of Kenya"
+        title="Mavuno Maize Flour | Premium Fortified Maize Flour from Kenya"
         description={siteConfig.defaultDescription}
         path="/"
-        image={productImg}
-        structuredData={{
-          "@context": "https://schema.org",
-          "@type": "Organization",
-          name: "Mavuno",
-          url: siteConfig.siteUrl,
-          logo: `${siteConfig.siteUrl}/mavuno-logo.png`,
-        }}
+        image={shareImage}
+        imageAlt="Mavuno Maize Flour packs beside fresh maize cobs"
+        structuredData={[organizationSchema, websiteSchema]}
       />
 
       <HeroSlider />

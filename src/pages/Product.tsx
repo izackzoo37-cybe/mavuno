@@ -7,6 +7,9 @@ import CTASection from "../components/CTASection";
 import Button from "../components/Button";
 import { productInfo, productSizes, productFeatures, type ProductSize } from "../data/productInfo";
 import { siteConfig } from "../data/siteConfig";
+import { absoluteUrl } from "../data/structuredData";
+// JPG, not WebP, so WhatsApp and Facebook link previews always show it.
+import productShareImage from "../assets/hero-products.jpg";
 
 export default function Product() {
   const [size, setSize] = useState<ProductSize["size"]>("2kg");
@@ -17,23 +20,25 @@ export default function Product() {
     showcaseRef.current?.scrollIntoView({ behavior: "smooth", block: "start" });
   }
 
-  const active = productSizes.find((p) => p.size === size) ?? productSizes[0];
-
   return (
     <>
       <SEO
         title="Mavuno Maize Flour | Quality Maize Flour in Kenya"
         description="Discover Mavuno Maize Flour in 1kg and 2kg packs. Quality sifted maize meal made for delicious everyday meals."
         path="/product"
-        image={active.image}
+        image={productShareImage}
+        imageAlt="A Mavuno team member holding a pack of Mavuno Maize Flour"
         type="product"
         structuredData={{
           "@context": "https://schema.org",
           "@type": "Product",
           name: productInfo.name,
           brand: { "@type": "Brand", name: productInfo.brand },
+          manufacturer: { "@id": `${siteConfig.siteUrl}/#organization` },
           description: siteConfig.defaultDescription,
-          image: productSizes.map((p) => p.image),
+          image: productSizes.map((p) => absoluteUrl(p.image)),
+          countryOfOrigin: "KE",
+          size: productSizes.map((p) => p.size).join(", "),
         }}
       />
 

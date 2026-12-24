@@ -4,7 +4,7 @@ import Button from "../components/Button";
 export default function NotFound() {
   return (
     <>
-      <SEO title="Page Not Found" description="The page you are looking for could not be found." path="/404" />
+      <SEO title="Page Not Found" description="The page you are looking for could not be found." path="/404" noindex />
       <section className="container-page py-28 text-center">
         <p className="font-display text-6xl text-maize-600">404</p>
         <h1 className="mt-4 font-display text-3xl text-ink">Page not found</h1>

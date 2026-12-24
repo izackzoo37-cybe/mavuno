@@ -14,14 +14,15 @@ export default function WhereToBuy() {
   return (
     <>
       <SEO
-        title="Where to Buy"
-        description="Find Mavuno Maize Flour at retail outlets near you, or get in touch for wholesale enquiries."
+        title="Where to Buy Mavuno Maize Flour in Kenya"
+        description="Buy Mavuno Maize Flour in 1kg and 2kg packs at shops and supermarkets, or contact us for wholesale, distributor and bulk orders in Kenya."
         path="/where-to-buy"
       />
       <Breadcrumbs items={[{ label: "Home", path: "/" }, { label: "Where to Buy" }]} />
 
       <section className="container-page py-14">
         <SectionHeading
+          as="h1"
           title="Where to Buy Mavuno"
           intro="Mavuno Maize Flour is made for families, retailers and businesses alike. Find the option that fits you below."
         />

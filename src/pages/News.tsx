@@ -17,15 +17,15 @@ export default function News() {
   return (
     <>
       <SEO
-        title="News & Events"
-        description="Mavuno Maize Flour officially opens — news, updates and events from our opening week and beyond."
+        title="Mavuno News & Events"
+        description="Mavuno Maize Flour officially opens in Njiru, Nairobi. Read news, opening-week photos, product updates and events from the Mavuno team."
         path="/news"
         image={feature?.image}
       />
       <Breadcrumbs items={[{ label: "Home", path: "/" }, { label: "News & Events" }]} />
 
       <section className="container-page py-14">
-        <SectionHeading title="News & Events" intro="Latest from Mavuno." />
+        <SectionHeading as="h1" title="News & Events" intro="Latest from Mavuno." />
       </section>
 
       <section className="container-page pb-20 space-y-12">

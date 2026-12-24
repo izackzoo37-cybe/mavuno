@@ -3,35 +3,22 @@ import Breadcrumbs from "../components/Breadcrumbs";
 import SectionHeading from "../components/SectionHeading";
 import ContactForm from "../components/ContactForm";
 import { contactInfo, socialLinks } from "../data/contactInfo";
-import { siteConfig } from "../data/siteConfig";
+import { organizationSchema } from "../data/structuredData";
 
 export default function Contact() {
   return (
     <>
       <SEO
-        title="Contact Us"
+        title="Contact Mavuno Maize Flour | Njiru, Nairobi"
         description="Get in touch with Mavuno Maize Flour — visit us on Makama Road, Njiru, off Kagundo Road, Nairobi, or reach us by phone, WhatsApp or email."
         path="/contact"
-        structuredData={{
-          "@context": "https://schema.org",
-          "@type": "Organization",
-          name: "Mavuno Maize Flour",
-          url: siteConfig.siteUrl,
-          email: contactInfo.email.general,
-          telephone: contactInfo.phoneTel,
-          address: {
-            "@type": "PostalAddress",
-            streetAddress: "Makama Road, Njiru, off Kagundo Road",
-            addressLocality: "Nairobi",
-            addressCountry: "KE",
-          },
-          sameAs: socialLinks.map((s) => s.url),
-        }}
+        structuredData={organizationSchema}
       />
       <Breadcrumbs items={[{ label: "Home", path: "/" }, { label: "Contact" }]} />
 
       <section className="container-page py-14">
         <SectionHeading
+          as="h1"
           title="Contact Us"
           intro="We'd love to hear from you. Reach out using any of the channels below, or send us a message."
         />

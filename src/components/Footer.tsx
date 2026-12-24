@@ -2,7 +2,7 @@ import { Link } from "react-router-dom";
 import { navLinks, siteConfig } from "../data/siteConfig";
 import { contactInfo, socialLinks } from "../data/contactInfo";
 import SocialIcon from "./SocialIcons";
-import logo from "../assets/mavuno-logo.png";
+import logo from "../assets/mavuno-logo-web.webp";
 
 export default function Footer() {
   return (

@@ -4,7 +4,7 @@ export const siteConfig = {
   productName: "Mavuno Maize Flour",
   slogan: "Unga Bora, Maisha Bora!",
   sloganTranslation: "Good Flour, Good Life!",
-  siteUrl: "https://www.mavunomaizeflour.co.ke",
+  siteUrl: "https://mavunomaizeflour.co.ke",
   defaultDescription:
     "Mavuno Maize Flour is a premium Grade 1 sifted maize meal, fortified with vitamins and minerals. A product of Kenya.",
   keywords: [

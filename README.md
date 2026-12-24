@@ -79,3 +79,18 @@ invented.
 - Higher-resolution product photography if available
 - The advertisement video in `public/videos/` is ~28 MB. Consider compressing
   it or serving it from a video host before launch for faster page loads
+
+## SEO and Google indexing
+
+- `npm run build` pre-renders every page to static HTML (`scripts/prerender.mjs`)
+  so Google and link previews see full content and tags without JavaScript.
+  It also writes `dist/sitemap.xml`.
+- When you add a page: add its `<Route>` in `src/App.tsx` **and** its entry in
+  the `routes` list in `scripts/prerender.mjs`, and give it an `<SEO>` block.
+- The site's address is `siteUrl` in `src/data/siteConfig.ts`
+  (`https://mavunomaizeflour.co.ke`, no `www`). Canonicals, sitemap and
+  structured data all come from it.
+- Business details for Google (address, phone, emails, social profiles) live in
+  `src/data/structuredData.ts`.
+- `public/_redirects` sends `www.` to the main domain and serves a real 404
+  for unknown addresses on Netlify.

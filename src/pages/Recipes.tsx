@@ -6,8 +6,8 @@ export default function Recipes() {
   return (
     <>
       <SEO
-        title="Recipes"
-        description="Six official Mavuno recipes — Ugali & Fish, Beef Stew, Chicken, Kales, Eggs and Omena — made with Mavuno Maize Flour."
+        title="Ugali Recipes with Mavuno Maize Flour"
+        description="Six easy Kenyan ugali recipes made with Mavuno Maize Flour: ugali with fish, beef stew, chicken, sukuma wiki (kales), eggs and omena."
         path="/recipes"
         image={recipes[0].image}
       />
